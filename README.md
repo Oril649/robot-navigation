@@ -1,7 +1,7 @@
 # Robot navigation in C++ and ROS 2
 
 A simulated robot drives through a room it has never seen. It draws a map with a laser scanner, finds
-a way to the goal, and avoids obstacles. The algorithms are my own C++17 code, without Nav2 or
+a way to the goal, and avoids obstacles. The algorithms are written from scratch in C++17, without Nav2 or
 Gazebo. ROS 2 nodes connect them.
 
 ![The robot maps a room and drives to the goal](docs/demo.gif)
@@ -136,3 +136,5 @@ macOS, and the ROS 2 packages in the official Jazzy image. **It has not run on G
 ## Licence
 
 [MIT](LICENSE)
+
+The first version was built with the help of Claude Code.
