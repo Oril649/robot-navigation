@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robot_nav_core</name>
+  <version>0.1.0</version>
+  <description>Mapping, planning, path following and obstacle avoidance in plain C++17.</description>
+  <maintainer email="maintainer@example.com">Ori Lev</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>cmake</buildtool_depend>
+  <test_depend>libgtest-dev</test_depend>
+  <export>
+    <build_type>cmake</build_type>
+  </export>
+</package>
