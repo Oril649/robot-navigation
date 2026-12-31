@@ -1,0 +1,4 @@
+*
+!robot_nav_core
+!robot_nav_ros
+!docker/entrypoint.sh
