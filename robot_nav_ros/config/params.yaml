@@ -1,0 +1,33 @@
+# All distances in metres, angles in radians, times in seconds.
+simulator:
+  ros__parameters:
+    range_noise: 0.02         # laser noise, standard deviation
+    wheel_bias: 0.01          # constant error of each wheel, standard deviation (1 %)
+    slips_per_second: 0.05    # sudden slips of each wheel
+    max_seconds: 180.0
+    success_distance: 0.30    # judged with the true position
+
+slam:
+  ros__parameters:
+    map_width: 220            # cells
+    map_height: 220
+    resolution: 0.05
+    origin_x: -0.5
+    origin_y: -0.5
+    use_scan_matching: true   # false = trust the wheels alone
+
+planner:
+  ros__parameters:
+    min_clearance: 0.27       # robot radius is 0.20
+    comfort_clearance: 0.50
+    comfort_weight: 3.0
+    unknown_weight: 0.3
+    goal_tolerance: 0.15
+
+controller:
+  ros__parameters:
+    lookahead: 0.45
+    max_linear: 0.5
+    max_angular: 1.5
+    safe_radius: 0.24
+    look_ahead_time: 1.2
