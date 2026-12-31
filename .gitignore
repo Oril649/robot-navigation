@@ -1,0 +1,15 @@
+# Build output
+build/
+install/
+log/
+output/
+.venv/
+__pycache__/
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Local working notes
+PROGRESS.md
